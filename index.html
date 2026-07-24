@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.danmercede.com/works/engram/" />
+  <title>Engram: a memory engine for AI agents</title>
+  <meta name="description"
+    content="A memory engine for AI agents: typed memories, budget-bounded recall under a hard token budget, timely forgetting, and contradiction adjudication. An MCP server any agent can adopt as its long-term memory backend. MIT." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Engram" />
+  <meta property="og:title" content="Engram: a memory engine for AI agents" />
+  <meta property="og:description"
+    content="Typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication, exposed over MCP so any agent can adopt it as a long-term memory backend. MIT." />
+  <meta property="og:url" content="https://www.danmercede.com/works/engram/" />
+  <meta property="og:image" content="https://www.danmercede.com/works/engram/og-card.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Engram: a memory engine for AI agents. Typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@danmercede" />
+  <meta name="twitter:creator" content="@danmercede" />
+  <meta name="twitter:title" content="Engram: a memory engine for AI agents" />
+  <meta name="twitter:description"
+    content="Typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication, exposed over MCP as an adoptable memory backend. MIT." />
+  <meta name="twitter:image" content="https://www.danmercede.com/works/engram/og-card.png" />
+  <meta name="twitter:image:alt" content="Engram: a memory engine for AI agents. Typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication." />
+
+  <!-- Brand favicons (Dan Mercede logo pack, DM mark) -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Structured data: SoftwareSourceCode + SoftwareApplication for the tool,
+       backlinking author/publisher to the hub Person (danmercede.com/#person).
+       Static so crawlers see it without executing JS. -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareSourceCode",
+          "@id": "https://www.danmercede.com/works/engram/#software",
+          "name": "Engram",
+          "description": "A memory engine for AI agents. Stores typed memories with per-type decay, scores importance at write time, ranks and greedily packs recall under a hard token budget, forgets on an Ebbinghaus schedule without deleting, and adjudicates contradictions with fail-safe parsing. Exposed over the Model Context Protocol as an adoptable memory backend.",
+          "url": "https://www.danmercede.com/works/engram/",
+          "codeRepository": "https://github.com/OrionArchitekton/engram",
+          "programmingLanguage": "TypeScript",
+          "runtimePlatform": "Node.js",
+          "license": "https://opensource.org/licenses/MIT",
+          "author": { "@id": "https://www.danmercede.com/#person" },
+          "maintainer": { "@id": "https://www.danmercede.com/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.danmercede.com/works/engram/#application",
+          "name": "Engram",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Web, Node.js",
+          "description": "A memory backend for AI agents over the Model Context Protocol: typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication, with a live board that surfaces every engine decision.",
+          "url": "https://www.danmercede.com/works/engram/",
+          "isAccessibleForFree": true,
+          "license": "https://opensource.org/licenses/MIT",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "author": { "@id": "https://www.danmercede.com/#person" },
+          "publisher": { "@id": "https://www.danmercede.com/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.danmercede.com/#person",
+          "name": "Dan Mercede",
+          "url": "https://www.danmercede.com"
+        }
+      ]
+    }
+  </script>
+
+  <!-- Fonts: Inter for UI, JetBrains Mono for code/terminal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind is bundled at build time (compiled stylesheet emitted by Vite);
+       no render-blocking CDN JIT compiler. Base/print styles live in index.css. -->
+</head>
+
+<body class="bg-white text-neutral-900 antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
