@@ -23,6 +23,8 @@ export interface ProductData {
   name: string;
   tagline: string;
   credibility: string;
+  /** Status notice shown above the calls to action (for example, that no demo is running). */
+  notice: string;
   /** Canonical URL of this microsite. */
   canonical: string;
   /** SEO meta description. */

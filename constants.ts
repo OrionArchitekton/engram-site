@@ -2,10 +2,6 @@ import { ProductData } from './types';
 
 const GITHUB = 'https://github.com/OrionArchitekton/engram';
 const VIDEO = 'https://youtu.be/MWBz4cQEByc';
-// Temporary hackathon demo instance. EPHEMERAL: slated for teardown after Qwen
-// judging (~2026-08-07). The page anchors proof on the repo and video, never on
-// this URL; it is surfaced only as a tertiary, clearly-temporary link.
-const LIVE = 'https://engram.orionbot.online';
 
 /**
  * Single source of truth for the Engram microsite.
@@ -15,8 +11,9 @@ const LIVE = 'https://engram.orionbot.online';
  * a memory backend any MCP-capable agent can adopt. Built for the Qwen Cloud
  * Global AI Hackathon 2026 (Track 1: MemoryAgent).
  *
- * Competition status is HONEST: submitted, judging in progress. Never state a
- * placement or win here; the announcement has not made one. The "67 unit tests"
+ * Competition status is HONEST: submitted. Never state a placement or win here
+ * that the announcement has not made. The hosted demo has been shut down, so this
+ * page is an example only and links no running instance. The "67 unit tests"
  * claim is verified by running the suite locally (6 files, 67 passed, zero
  * network). No latency, accuracy, adoption, or benchmark numbers are invented.
  */
@@ -25,7 +22,9 @@ export const PRODUCT_DATA: ProductData = {
   tagline:
     'A memory engine for AI agents: typed memories, budget-bounded recall, timely forgetting, and contradiction adjudication.',
   credibility:
-    'Open source (MIT) · TypeScript · 67 unit tests across 6 files, all green · Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent), judging in progress.',
+    'Open source (MIT) · TypeScript · 67 unit tests across 6 files, all green · submitted to the Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent).',
+  notice:
+    'Example only. No hosted instance of Engram is running: the hackathon demo has been shut down. The code, tests and demo video are public, and you can run it yourself with your own Qwen Cloud key.',
   canonical: 'https://www.danmercede.com/works/engram/',
   metaDescription:
     'A memory engine for AI agents: typed memories, budget-bounded recall under a hard token budget, timely forgetting, and contradiction adjudication. An MCP server any agent can adopt as its long-term memory backend. MIT.',
@@ -167,10 +166,9 @@ export const PRODUCT_DATA: ProductData = {
   links: [
     { label: 'GitHub repository', url: GITHUB, primary: true },
     { label: 'Demo video', url: VIDEO, primary: true },
-    { label: 'Try the demo instance (temporary)', url: LIVE },
     { label: 'Dan Mercede', url: 'https://www.danmercede.com' },
   ],
 
   footerNote:
-    'MIT licensed. Built by Dan Mercede. Submitted to the Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent); judging in progress.',
+    'MIT licensed. Built by Dan Mercede. Submitted to the Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent).',
 };
