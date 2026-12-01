@@ -24,7 +24,7 @@ export const PRODUCT_DATA: ProductData = {
   credibility:
     'Open source (MIT) · TypeScript · 67 unit tests across 6 files, all green · submitted to the Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent).',
   notice:
-    'Example only. Engram is not running anywhere: the hosted hackathon demo has been shut down. The code, tests and demo video are public, and you can run it yourself with your own model key.',
+    'Example only. No hosted instance of Engram is running: the hackathon demo has been shut down. The code, tests and demo video are public, and you can run it yourself with your own Qwen Cloud key.',
   canonical: 'https://www.danmercede.com/works/engram/',
   metaDescription:
     'A memory engine for AI agents: typed memories, budget-bounded recall under a hard token budget, timely forgetting, and contradiction adjudication. An MCP server any agent can adopt as its long-term memory backend. MIT.',

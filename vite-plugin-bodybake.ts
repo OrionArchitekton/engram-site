@@ -81,7 +81,7 @@ export function renderBakedBody(data: ProductData): string {
     `<h1>${escapeHtml(name)}</h1>`,
     `<p>${escapeHtml(tagline)}</p>`,
     `<p>${escapeHtml(credibility)}</p>`,
-    `<p>${escapeHtml(notice)}</p>`,
+    `<p role="note">${escapeHtml(notice)}</p>`,
     `</header>`,
     `<section>`,
     `<h2>${escapeHtml(problem.heading)}</h2>`,
