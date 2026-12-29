@@ -62,6 +62,7 @@ const App: React.FC = () => {
     name,
     tagline,
     credibility,
+    notice,
     problem,
     whatItDoes,
     cta,
@@ -93,7 +94,13 @@ const App: React.FC = () => {
           <p className="text-lg md:text-xl text-neutral-700 font-light mb-4 max-w-2xl">
             {tagline}
           </p>
-          <p className="text-sm text-neutral-500 mb-8">{credibility}</p>
+          <p className="text-sm text-neutral-500 mb-6">{credibility}</p>
+          <p
+            role="note"
+            className="text-sm text-neutral-900 border-l-4 border-copper-dark bg-neutral-50 px-4 py-3 mb-8 max-w-2xl"
+          >
+            {notice}
+          </p>
 
           <div className="flex flex-col sm:flex-row gap-3">
             <a

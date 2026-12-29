@@ -31,8 +31,7 @@ npm run preview
 ## Boundaries
 
 Keep claims grounded in the source project README, the passing test suite, and
-verified behavior. Competition status is honest: submitted, judging in progress.
-Never state a placement the announcement has not made. The live instance at
-engram.orionbot.online is a temporary hackathon demo, slated for teardown after
-judging; anchor proof on the repo and video, not that URL. Do not change the
-Engram engine from this repo.
+verified behavior. Competition status is honest: submitted. Never state a
+placement the announcement has not made. The hosted hackathon demo has been shut
+down, so this page is an example only: anchor proof on the repo and video. Do not
+change the Engram engine from this repo.

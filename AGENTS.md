@@ -13,11 +13,10 @@ and cache config for the site surface.
   memory board behavior (github.com/OrionArchitekton/engram).
 - Keep product claims grounded in the source project README, the passing test
   suite, and verified behavior. Competition status is honest: submitted to the
-  Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent), judging in
-  progress; never state a placement here first.
-- The live instance at engram.orionbot.online is a temporary hackathon demo
-  slated for teardown after judging. Anchor proof on the repo and video; surface
-  the live URL only as a tertiary, clearly-temporary link.
+  Qwen Cloud Global AI Hackathon 2026 (Track 1: MemoryAgent); never state a
+  placement here first.
+- The hosted hackathon demo has been shut down. This page is an example only:
+  keep the notice, anchor proof on the repo and video, and link no running demo.
 
 ## Authority Order
 
