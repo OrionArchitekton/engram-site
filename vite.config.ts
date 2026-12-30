@@ -7,13 +7,14 @@ import { bodyBake } from './vite-plugin-bodybake';
 // `define` block is identity-spoke-specific and is intentionally dropped here:
 // this product microsite needs no API key.
 export default defineConfig({
-  // Served under the brand path https://www.danmercede.com/works/engram/
-  // (the hub Vercel-rewrites that path to this project's .vercel.app). `base` makes the
-  // emitted asset refs and favicon resolve under that path so the proxied page is self-consistent.
-  base: '/works/engram/',
+  // danmercede.com builds https://www.danmercede.com/works/engram/ itself and no longer
+  // forwards that path here. This project is served from the root of its own address,
+  // so the files must be looked up from the root too.
+  base: '/',
   server: {
     port: 3000,
-    host: '0.0.0.0',
+    // Only this computer: an open development server can leak files (CVE-2026-140097).
+    host: '127.0.0.1',
   },
   plugins: [react(), bodyBake()],
   resolve: {
